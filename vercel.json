@@ -6,7 +6,6 @@
       "has": [
         {
           "type": "host",
-          "key": "host",
           "value": "pakistan-scholars-premium.vercel.app"
         }
       ],
