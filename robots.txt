@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 
-Sitemap: https://pakistan-scholars.devs.surf/sitemap.xml
+Sitemap: https://pakistans-scholar.devs.surf/sitemap.xml
