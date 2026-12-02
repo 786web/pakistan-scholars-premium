@@ -17,7 +17,6 @@
       "has": [
         {
           "type": "host",
-          "key": "host",
           "value": "pakistan-scholars.devs.surf"
         }
       ],
