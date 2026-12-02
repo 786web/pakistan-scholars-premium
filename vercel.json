@@ -11,6 +11,18 @@
       ],
       "destination": "https://pakistan-scholars.devs.surf/:path*",
       "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "key": "host",
+          "value": "pakistan-scholars.devs.surf"
+        }
+      ],
+      "destination": "https://pakistans-scholar.devs.surf/:path*",
+      "permanent": true
     }
   ],
   "headers": [
